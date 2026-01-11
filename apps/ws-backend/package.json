@@ -1,0 +1,19 @@
+{
+    "name": "ws-backend",
+    "version": "0.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "bun --watch src/index.ts",
+        "start": "bun src/index.ts"
+    },
+    "dependencies": {
+        "@poker/db": "workspace:*",
+        "@poker/types": "workspace:*",
+        "@poker/engine": "workspace:*",
+        "ws": "latest",
+        "@types/ws": "latest"
+    },
+    "devDependencies": {
+        "@types/bun": "^1.3.5"
+    }
+}

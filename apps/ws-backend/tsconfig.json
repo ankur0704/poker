@@ -1,0 +1,17 @@
+{
+    "extends": "../../tsconfig.json",
+    "compilerOptions": {
+        "baseUrl": ".",
+        "paths": {
+            "@poker/*": [
+                "../../packages/*/index.ts"
+            ]
+        },
+        "types": [
+            "bun"
+        ]
+    },
+    "include": [
+        "src/**/*"
+    ]
+}

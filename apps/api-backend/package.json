@@ -1,0 +1,21 @@
+{
+    "name": "api-backend",
+    "version": "0.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "bun --watch src/index.ts",
+        "start": "bun src/index.ts"
+    },
+    "dependencies": {
+        "@elysiajs/cors": "^1.4.1",
+        "@poker/db": "workspace:*",
+        "@poker/types": "workspace:*",
+        "drizzle-orm": "^0.45.1",
+        "elysia": "latest",
+        "elysia-logger": "^0.5.2",
+        "jose": "^6.1.3"
+    },
+    "devDependencies": {
+        "@types/bun": "^1.3.5"
+    }
+}
