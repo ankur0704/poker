@@ -5,6 +5,6 @@ export default {
     out: './drizzle',
     dialect: 'postgresql',
     dbCredentials: {
-        url: process.env.DATABASE_URL || 'postgres://postgres:Welcome@123@localhost:5432/poker',
+        url: process.env.DATABASE_URL!,
     },
 } satisfies Config;

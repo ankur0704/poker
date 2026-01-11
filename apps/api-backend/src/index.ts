@@ -4,7 +4,7 @@ import { eq } from 'drizzle-orm';
 import { cors } from '@elysiajs/cors';
 import { SignJWT, jwtVerify } from 'jose';
 
-const JWT_SECRET = new TextEncoder().encode(process.env.JWT_SECRET || 'poker-secret-key-123');
+const JWT_SECRET = new TextEncoder().encode(process.env.JWT_SECRET!);
 
 const app = new Elysia({ strict: false })
     .use(cors({
